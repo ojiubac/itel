@@ -1,0 +1,223 @@
+
+body {
+    background-color: #EEEEEE;
+}
+
+
+footer {
+    background-color: navy;
+    margin-top: 5px;
+   display: flex;
+   padding: 10px;
+   font-family: "Libre Baskerville", serif;
+   color: white;
+}
+.rights {
+    margin-left: 2%;
+}
+.rights-1 {
+    margin: auto
+}
+
+
+.review-1 {
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    background-color: #005A9C;
+    text-align: center;
+    font-size: 20px;
+}
+
+.review-1 h1 {
+    font-size: 2rem;
+}
+
+.product {
+    display: flex;
+    margin-left: 13%;
+}
+
+.product-box {
+    border: 2px solid navy;
+    margin: 10px;
+    width: 40%;
+}
+
+.box-1 {
+    text-align: right;
+}
+
+
+
+.product-box h2 {
+    padding: 10px;
+    color: white;
+    background-color: navy;
+    margin: 0;
+    text-align: center;
+
+}
+
+.product-value {
+    text-align: center;
+}
+
+.product-value p {
+    text-align: left;
+    font-family: 'Roboto', sans-serif;
+    text-transform: none;
+}
+
+.product-value a {
+    display: inline-block;
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    width: 100px;
+}
+
+
+.product-content {
+    display: flex;
+    padding: 10px;
+}
+
+.product-content img {
+    width: 45%;
+}
+
+.product-content p {
+    font-size: 20px;
+    margin: 10px
+}
+
+@media (max-width: 700px) {
+    .product {
+        display: flex;
+        flex-direction: column;
+        margin-left: auto;
+        align-items: center;
+    }
+    .product-box {
+        width: 90%;
+    }
+}
+
+
+.verdict {
+    border: 2px solid navy;
+
+}
+
+
+.verdict h4 {
+    padding: 10px;
+    color: white;
+    background-color: navy;
+    margin: 0;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.verdict p {
+    text-align: center;
+    font-family: 'Roboto', sans-serif;;
+}
+
+.read {
+    background-color: yellow;
+    height: 20px;
+    width: 20px;
+
+}
+
+.heading-1 {
+    text-align: center;
+    text-transform: uppercase;
+    
+}                    
+
+.text-content p {
+    text-align: start;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+
+.review {
+    display: flex;
+    margin: 20px;
+    
+}
+.review-image {
+    width: 40%;
+    height: 40%;
+}
+.review-image img {
+    width: 100%;
+}
+.review-details {
+    width: 60%;
+    padding: 20px;
+    font-family: 'Roboto', sans-serif;
+
+}
+.review p {
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    
+}
+
+
+#advantages {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+#disadvantages {
+    text-transform: uppercase;
+    text-align: center;
+}
+#disadvantages-1 {
+    background: black;
+    color: red;
+    text-align: center
+}
+
+.homepage {
+    background-color: navy;
+    padding: 10px;
+    height: 3%;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    color: #EEEEEE;
+}
+
+.itel-review {
+    display: flex;
+    margin: 20px;
+}
+.itel-review1 {
+    width: 40%;
+    height: 40%;
+}
+.itel-review1 img {
+    width: 100%;
+}
+
+
+.itel-review2 {
+    width: 60%;
+    padding: 10px;
+    font-family: 'Roboto', sans-serif;
+
+}
+
+.itel-review2 p {
+    text-align: center;
+}
